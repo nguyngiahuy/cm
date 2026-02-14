@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SupportGamer | Gaming Optimization</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Orbitron',sans-serif;
+  background:#070b14;
+  color:white;
+  overflow-x:hidden;
+  position:relative;
+}
+
+/* ================= BACKGROUND CYBER ================= */
+
+.cyber-grid{
+  position:fixed;
+  width:100%;
+  height:100%;
+  background:
+  linear-gradient(rgba(0,255,255,0.05) 1px, transparent 1px),
+  linear-gradient(90deg, rgba(0,255,255,0.05) 1px, transparent 1px);
+  background-size:40px 40px;
+  z-index:-2;
+}
+
+.glow{
+  position:fixed;
+  width:800px;
+  height:800px;
+  background:radial-gradient(circle,#00f0ff33,#ff00ff22,transparent 70%);
+  filter:blur(120px);
+  animation:moveGlow 10s infinite alternate ease-in-out;
+  z-index:-1;
+}
+
+@keyframes moveGlow{
+  from{transform:translate(-150px,-100px);}
+  to{transform:translate(150px,100px);}
+}
+
+/* ================= HEADER ================= */
+
+.header{
+  text-align:center;
+  padding-top:60px;
+}
+
+.logo{
+  font-size:60px;
+  font-weight:900;
+  letter-spacing:4px;
+  background:linear-gradient(90deg,#00f0ff,#ff00ff,#00ffcc);
+  background-size:300%;
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  animation:gradientMove 6s infinite ease;
+}
+
+@keyframes gradientMove{
+  0%{background-position:0%}
+  50%{background-position:100%}
+  100%{background-position:0%}
+}
+
+.tagline{
+  margin-top:15px;
+  font-size:14px;
+  opacity:0.7;
+}
+
+/* ================= CARD ================= */
+
+.container{
+  display:flex;
+  justify-content:center;
+  margin-top:60px;
+  padding-bottom:80px;
+}
+
+.card{
+  width:520px;
+  padding:50px 40px;
+  border-radius:25px;
+  background:rgba(20,25,40,0.75);
+  backdrop-filter:blur(20px);
+  border:1px solid rgba(0,255,255,0.3);
+  box-shadow:0 0 60px rgba(0,255,255,0.25);
+}
+
+.section-title{
+  font-size:18px;
+  margin-bottom:20px;
+  color:#00f0ff;
+}
+
+.list{
+  font-size:14px;
+  line-height:1.8;
+  opacity:0.85;
+  margin-bottom:30px;
+}
+
+/* ================= BUTTON ================= */
+
+.download-btn{
+  display:block;
+  width:100%;
+  text-align:center;
+  padding:18px;
+  border-radius:60px;
+  background:linear-gradient(45deg,#00f0ff,#ff00ff);
+  color:black;
+  font-weight:900;
+  text-decoration:none;
+  box-shadow:0 0 25px #00f0ff;
+  transition:0.3s;
+}
+
+.download-btn:hover{
+  transform:scale(1.05);
+  box-shadow:0 0 70px #ff00ff;
+}
+
+/* ================= FOOTER ================= */
+
+.footer{
+  text-align:center;
+  margin-top:30px;
+  font-size:12px;
+  opacity:0.5;
+}
+</style>
+</head>
+
+<body>
+
+<div class="cyber-grid"></div>
+<div class="glow"></div>
+
+<div class="header">
+  <div class="logo">SupportGamer</div>
+  <div class="tagline">Gaming Network Optimization Profile</div>
+</div>
+
+<div class="container">
+  <div class="card">
+
+    <div class="section-title">TÍNH NĂNG</div>
+    <div class="list">
+      • Tối ưu DNS giảm độ trễ<br>
+      • Ổn định mạng khi chơi game<br>
+      • Không can thiệp phần cứng<br>
+      • Tương thích iOS 14+
+    </div>
+
+    <div class="section-title">THÔNG TIN</div>
+    <div class="list">
+      • Version: 1.0<br>
+      • Website: SupportGamer.vn<br>
+      • Bảo mật & an toàn
+    </div>
+
+    <!-- ĐỔI TÊN FILE TẠI ĐÂY -->
+    <a href="SupportGamer.mobileconfig" class="download-btn" download>
+      DOWNLOAD PROFILE
+    </a>
+
+  </div>
+</div>
+
+<div class="footer">
+  © 2026 SupportGamer Network Optimization
+</div>
+
+</body>
+</html>
